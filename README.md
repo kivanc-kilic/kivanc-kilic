@@ -2,7 +2,7 @@
 
 Ankara Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. 3D uygulamalar ve sisteme yakın yazılım geliştiriyorum.
 
-**Portfolyo:** [kivanc-kilic.github.io](https://kivanc-kilic.github.io) · **English:** [portfolio](https://kivanc-kilic.github.io/?lang=en) · **LinkedIn:** [kivanc-kilic](https://www.linkedin.com/in/kivanc-kilic-a526bb31a)
+**Portfolyo:** [kivanc-kilic.github.io](https://kivanc-kilic.github.io) · **English:** [portfolio](https://kivanc-kilic.github.io/?lang=en) · **LinkedIn:** [kivanc-kilic](https://www.linkedin.com/in/k%C4%B1van%C3%A7-k%C4%B1l%C4%B1%C3%A7-a526bb31a)
 
 ### Projeler
 
